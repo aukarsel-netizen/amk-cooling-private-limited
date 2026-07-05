@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: http://amkcooling.in/sitemap.xml
